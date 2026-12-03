@@ -2,7 +2,9 @@
   "pending": {
     "id": "avvocato-096",
     "url": "https://avvocatodelmonte.com/approfondimenti/mediazione-online-preparare-documenti-partecipanti-e-poteri",
-    "stagedAt": "2026-12-03T09:09:56.006Z"
+    "stagedAt": "2026-12-03T09:09:56.006Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-03T09:10:10.454Z"
   },
   "lastVerified": {
     "id": "avvocato-063",
