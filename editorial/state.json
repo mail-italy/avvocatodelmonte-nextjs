@@ -2,7 +2,9 @@
   "pending": {
     "id": "avvocato-007",
     "url": "https://avvocatodelmonte.com/approfondimenti/violazione-di-legge-e-falsa-applicazione-leggere-la-censura-civile",
-    "stagedAt": "2026-12-05T16:26:25.184Z"
+    "stagedAt": "2026-12-05T16:26:25.184Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-05T16:26:39.335Z"
   },
   "lastVerified": {
     "id": "avvocato-096",
