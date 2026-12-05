@@ -1,5 +1,9 @@
 {
-  "pending": null,
+  "pending": {
+    "id": "avvocato-007",
+    "url": "https://avvocatodelmonte.com/approfondimenti/violazione-di-legge-e-falsa-applicazione-leggere-la-censura-civile",
+    "stagedAt": "2026-12-05T16:26:25.184Z"
+  },
   "lastVerified": {
     "id": "avvocato-096",
     "url": "https://avvocatodelmonte.com/approfondimenti/mediazione-online-preparare-documenti-partecipanti-e-poteri",
