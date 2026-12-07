@@ -2,7 +2,9 @@
   "pending": {
     "id": "avvocato-046",
     "url": "https://avvocatodelmonte.com/approfondimenti/esame-radiologico-contestato-conservare-immagini-e-referti",
-    "stagedAt": "2026-12-07T20:51:13.565Z"
+    "stagedAt": "2026-12-07T20:51:13.565Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-07T20:51:32.796Z"
   },
   "lastVerified": {
     "id": "avvocato-007",
