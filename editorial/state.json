@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "avvocato-046",
     "url": "https://avvocatodelmonte.com/approfondimenti/esame-radiologico-contestato-conservare-immagini-e-referti",
-    "stagedAt": "2026-12-07T20:51:13.565Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2026-12-07T20:51:32.796Z"
-  },
-  "lastVerified": {
-    "id": "avvocato-007",
-    "url": "https://avvocatodelmonte.com/approfondimenti/violazione-di-legge-e-falsa-applicazione-leggere-la-censura-civile",
-    "checkedAt": "2026-12-05T16:27:37.872Z",
+    "checkedAt": "2026-12-07T20:52:30.457Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
