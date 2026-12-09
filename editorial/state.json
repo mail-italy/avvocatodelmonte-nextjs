@@ -2,7 +2,9 @@
   "pending": {
     "id": "avvocato-008",
     "url": "https://avvocatodelmonte.com/approfondimenti/procura-speciale-per-cassazione-civile-preparazione-e-controlli",
-    "stagedAt": "2026-12-09T22:32:36.123Z"
+    "stagedAt": "2026-12-09T22:32:36.123Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-09T22:32:54.374Z"
   },
   "lastVerified": {
     "id": "avvocato-046",
