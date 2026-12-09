@@ -1,5 +1,9 @@
 {
-  "pending": null,
+  "pending": {
+    "id": "avvocato-008",
+    "url": "https://avvocatodelmonte.com/approfondimenti/procura-speciale-per-cassazione-civile-preparazione-e-controlli",
+    "stagedAt": "2026-12-09T22:32:36.123Z"
+  },
   "lastVerified": {
     "id": "avvocato-046",
     "url": "https://avvocatodelmonte.com/approfondimenti/esame-radiologico-contestato-conservare-immagini-e-referti",
