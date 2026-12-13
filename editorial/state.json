@@ -1,5 +1,9 @@
 {
-  "pending": null,
+  "pending": {
+    "id": "avvocato-030",
+    "url": "https://avvocatodelmonte.com/approfondimenti/nullita-processuali-nel-ricorso-penale-la-cronologia-delle-eccezioni",
+    "stagedAt": "2026-12-13T22:55:52.244Z"
+  },
   "lastVerified": {
     "id": "avvocato-008",
     "url": "https://avvocatodelmonte.com/approfondimenti/procura-speciale-per-cassazione-civile-preparazione-e-controlli",
