@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "avvocato-073",
     "url": "https://avvocatodelmonte.com/approfondimenti/sinistro-con-veicolo-non-assicurato-documenti-e-soggetti-da-individuare",
-    "stagedAt": "2026-12-16T18:05:03.239Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2026-12-16T18:05:15.769Z"
-  },
-  "lastVerified": {
-    "id": "avvocato-030",
-    "url": "https://avvocatodelmonte.com/approfondimenti/nullita-processuali-nel-ricorso-penale-la-cronologia-delle-eccezioni",
-    "checkedAt": "2026-12-13T22:57:03.813Z",
+    "checkedAt": "2026-12-16T18:06:14.043Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
