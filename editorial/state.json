@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "avvocato-081",
     "url": "https://avvocatodelmonte.com/approfondimenti/macchinario-che-cambia-dopo-l-infortunio-conservare-le-informazioni-tecniche",
-    "stagedAt": "2026-12-18T13:59:44.406Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2026-12-18T14:00:03.058Z"
-  },
-  "lastVerified": {
-    "id": "avvocato-073",
-    "url": "https://avvocatodelmonte.com/approfondimenti/sinistro-con-veicolo-non-assicurato-documenti-e-soggetti-da-individuare",
-    "checkedAt": "2026-12-16T18:06:14.043Z",
+    "checkedAt": "2026-12-18T14:01:02.901Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
