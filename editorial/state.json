@@ -2,7 +2,9 @@
   "pending": {
     "id": "avvocato-047",
     "url": "https://avvocatodelmonte.com/approfondimenti/anestesia-e-complicanze-quali-documenti-servono-al-medico-legale",
-    "stagedAt": "2026-12-20T13:30:32.914Z"
+    "stagedAt": "2026-12-20T13:30:32.914Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-20T13:30:46.149Z"
   },
   "lastVerified": {
     "id": "avvocato-081",
