@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "avvocato-009",
     "url": "https://avvocatodelmonte.com/approfondimenti/documenti-nuovi-in-cassazione-civile-perche-l-archivio-non-puo-essere-integrato-liberamente",
-    "stagedAt": "2026-12-22T15:05:24.775Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2026-12-22T15:05:41.462Z"
-  },
-  "lastVerified": {
-    "id": "avvocato-047",
-    "url": "https://avvocatodelmonte.com/approfondimenti/anestesia-e-complicanze-quali-documenti-servono-al-medico-legale",
-    "checkedAt": "2026-12-20T13:31:45.058Z",
+    "checkedAt": "2026-12-22T15:06:40.432Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
