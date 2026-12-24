@@ -2,7 +2,9 @@
   "pending": {
     "id": "avvocato-064",
     "url": "https://avvocatodelmonte.com/approfondimenti/acconto-sul-risarcimento-e-saldo-definitivo-leggere-le-quietanze",
-    "stagedAt": "2026-12-24T14:54:45.990Z"
+    "stagedAt": "2026-12-24T14:54:45.990Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-24T14:54:58.442Z"
   },
   "lastVerified": {
     "id": "avvocato-009",
