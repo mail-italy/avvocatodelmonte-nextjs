@@ -2,7 +2,9 @@
   "pending": {
     "id": "avvocato-031",
     "url": "https://avvocatodelmonte.com/approfondimenti/prova-decisiva-non-assunta-preparare-la-verifica-per-la-cassazione-penale",
-    "stagedAt": "2026-12-26T14:15:58.348Z"
+    "stagedAt": "2026-12-26T14:15:58.348Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-26T14:16:12.945Z"
   },
   "lastVerified": {
     "id": "avvocato-064",
