@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "avvocato-031",
     "url": "https://avvocatodelmonte.com/approfondimenti/prova-decisiva-non-assunta-preparare-la-verifica-per-la-cassazione-penale",
-    "stagedAt": "2026-12-26T14:15:58.348Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2026-12-26T14:16:12.945Z"
-  },
-  "lastVerified": {
-    "id": "avvocato-064",
-    "url": "https://avvocatodelmonte.com/approfondimenti/acconto-sul-risarcimento-e-saldo-definitivo-leggere-le-quietanze",
-    "checkedAt": "2026-12-24T14:55:55.886Z",
+    "checkedAt": "2026-12-26T14:17:12.392Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
