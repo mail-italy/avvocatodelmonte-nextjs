@@ -2,7 +2,9 @@
   "pending": {
     "id": "avvocato-048",
     "url": "https://avvocatodelmonte.com/approfondimenti/caduta-del-paziente-ricoverato-organizzazione-e-danno",
-    "stagedAt": "2026-12-28T17:55:23.649Z"
+    "stagedAt": "2026-12-28T17:55:23.649Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-28T17:55:41.784Z"
   },
   "lastVerified": {
     "id": "avvocato-031",
