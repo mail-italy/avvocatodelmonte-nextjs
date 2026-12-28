@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "avvocato-048",
     "url": "https://avvocatodelmonte.com/approfondimenti/caduta-del-paziente-ricoverato-organizzazione-e-danno",
-    "stagedAt": "2026-12-28T17:55:23.649Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2026-12-28T17:55:41.784Z"
-  },
-  "lastVerified": {
-    "id": "avvocato-031",
-    "url": "https://avvocatodelmonte.com/approfondimenti/prova-decisiva-non-assunta-preparare-la-verifica-per-la-cassazione-penale",
-    "checkedAt": "2026-12-26T14:17:12.392Z",
+    "checkedAt": "2026-12-28T17:56:40.187Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
