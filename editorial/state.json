@@ -2,7 +2,9 @@
   "pending": {
     "id": "avvocato-088",
     "url": "https://avvocatodelmonte.com/approfondimenti/rendiconto-tra-coeredi-in-giudizio-costruire-la-prova-dei-movimenti",
-    "stagedAt": "2026-12-30T15:17:36.014Z"
+    "stagedAt": "2026-12-30T15:17:36.014Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-30T15:17:52.693Z"
   },
   "lastVerified": {
     "id": "avvocato-048",
