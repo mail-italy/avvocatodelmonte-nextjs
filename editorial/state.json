@@ -2,7 +2,9 @@
   "pending": {
     "id": "avvocato-092",
     "url": "https://avvocatodelmonte.com/approfondimenti/capacita-del-testatore-nel-processo-ricostruire-il-tempo-dell-atto",
-    "stagedAt": "2027-01-01T15:53:40.376Z"
+    "stagedAt": "2027-01-01T15:53:40.376Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2027-01-01T15:53:57.871Z"
   },
   "lastVerified": {
     "id": "avvocato-088",
