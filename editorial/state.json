@@ -1,5 +1,9 @@
 {
-  "pending": null,
+  "pending": {
+    "id": "avvocato-092",
+    "url": "https://avvocatodelmonte.com/approfondimenti/capacita-del-testatore-nel-processo-ricostruire-il-tempo-dell-atto",
+    "stagedAt": "2027-01-01T15:53:40.376Z"
+  },
   "lastVerified": {
     "id": "avvocato-088",
     "url": "https://avvocatodelmonte.com/approfondimenti/rendiconto-tra-coeredi-in-giudizio-costruire-la-prova-dei-movimenti",
